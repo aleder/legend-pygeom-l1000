@@ -162,3 +162,10 @@ Thumbs.db
 # Setup configs for the repo
 src/pygeoml1000/configs/channelmap.json
 src/pygeoml1000/configs/special_metadata.yaml
+
+
+# Local virtual environment
+Lpygeom_env/
+
+# Generated geometry output
+*.gdml
